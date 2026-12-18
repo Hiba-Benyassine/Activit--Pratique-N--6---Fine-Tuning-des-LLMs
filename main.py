@@ -1,5 +1,5 @@
 def main():
-    print("Hello from activit-pratique-n-6-fine-tuning-des-llms!")
+    print("Hello from fine-tuning-llm!")
 
 
 if __name__ == "__main__":
